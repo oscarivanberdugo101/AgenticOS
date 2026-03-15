@@ -1,0 +1,2 @@
+# AgenticOS
+Laboratorio IA- Simulación 
